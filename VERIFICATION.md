@@ -28,6 +28,6 @@ All four mutants failed through assertions rather than test errors. There are fi
 
 [Stress evidence](reports/verification-reviewed/stress.json) records the admitted 60,367-byte, 18-case input in both modes. JSON was 191,828 bytes; measured Markdown was 628,849 bytes and rejected by the ordinary 524,288-byte cap. An enlarged cap was used only to measure size. This does not establish a maximum report bound.
 
-Original red runs and the first failed verifier remain in reports/stage2-red.*, reports/stage3-first.* and reports/verification/. The original pre-code freeze is in research/freeze-v1/; [correction record](research/FREEZE-CORRECTION.md) explains the post-code container-depth clarification. The current freeze binds the clarified contract. Both fixture files remain byte-identical to their originals.
+Original red runs and the first failed verifier remain in reports/stage2-red.*, reports/stage3-first.* and reports/verification/. The original pre-code freeze is in `research/freeze-v1/`. The [implementation review](REVIEW.md) explains the subsequent clarification of the container-depth rule. The current freeze binds the clarified contract. Both fixture files remain byte-identical to their originals.
 
 Limits: synthetic normalized declarations, trusted local host, Windows and this runtime only. No actual HTTP/raw parser/server/browser behavior, upstream execution, hosted CI, production security assurance, independent review or secret-history certification was verified.
